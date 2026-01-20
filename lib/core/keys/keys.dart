@@ -1,0 +1,23 @@
+enum SharedKeys {
+  firstName,
+  lastName,
+  type,
+  remember,
+  userFace,
+  faceImage,
+  password,
+  userID,
+  user,
+  userName,
+  branchId,
+  email,
+  token,
+  admin,
+  roomId,
+  customer,
+  userId,
+  batteryDialogShown,
+  isLogin,
+  list,
+  isSubscribe
+}
