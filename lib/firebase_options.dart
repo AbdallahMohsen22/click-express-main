@@ -48,11 +48,11 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCOPyS14UDxeuKIMd-efmdKXRZJ-6nagZQ',
-    appId: '1:250260331531:ios:f46cd764cf6f7d9431fb0e',
-    messagingSenderId: '250260331531',
-    projectId: 'cick-express',
-    storageBucket: 'cick-express.firebasestorage.app',
+    apiKey: 'AIzaSyB-reX1fyP9OfwcfUBugKy2t2gazHTBGT4',
+    appId: '1:397379841323:ios:b8187e4423c7931088296e',
+    messagingSenderId: '397379841323',
+    projectId: 'clickexpress-61da6',
+    storageBucket: 'clickexpress-61da6.firebasestorage.app',
     iosBundleId: 'com.metafortech.clickexpress',
   );
 
